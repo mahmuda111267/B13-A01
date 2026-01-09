@@ -1,0 +1,100 @@
+/* common section */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Inter", sans-serif;
+}
+
+button {
+  height: 44px;
+  min-width: 164px;
+  padding: 15px;
+  background-color: #30b868;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 15px;
+}
+button:hover {
+  background-color: blueviolet;
+  color: black;
+}
+
+/* navbar section */
+nav {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: white;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+}
+nav ul li a:hover {
+  color: #30b868;
+}
+
+/* Banner Section */
+.banner {
+  width: 100%;
+  min-height: 700px;
+  background: url("./assets/hero-bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner-content {
+  max-width: 50%;
+}
+
+.now {
+  text-align: center;
+  margin: 20px 0px;
+}
+.now button {
+  font-size: 16px;
+  color: #30b868;
+  background-color: white;
+  width: 230px;
+  border-radius: 30px;
+}
+.banner-content h1 {
+  text-align: center;
+  color: white;
+  font-size: 72px;
+}
+
+.banner-content p {
+  font-size: 18px;
+  color: white;
+  margin: 20px 0px;
+  text-align: center;
+  line-height: 35px;
+}
+.banner-button {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.button-01 button {
+  background-color: inherit;
+  border: 2px solid white;
+}
